@@ -58,17 +58,17 @@ Contains externally accessible services:
 
 
 Technologies Used
-Technology	Purpose
-pfSense	Firewall & Routing
-Windows Server	Active Directory & DNS
-Windows 10	Domain Client
-Ubuntu Server	Hosting Services
-Apache2	Web Server
-SSH	Remote Administration
-FTP	File Transfer Service
-DNS	Name Resolution
-NTFS	File Permissions
-IPsec VPN	Secure Connectivity
+Technology	        Purpose
+pfSense	            Firewall & Routing
+Windows Server	    Active Directory & DNS
+Windows 10	        Domain Client
+Ubuntu Server	      Hosting Services
+Apache2	            Web Server
+SSH	                Remote Administration
+FTP	                File Transfer Service
+DNS	                Name Resolution
+NTFS	              File Permissions
+IPsec               VPN	Secure Connectivity
 
 
 

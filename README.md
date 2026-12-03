@@ -371,17 +371,16 @@ By combining `pfSense`, Active Directory, DNS services, VPN connectivity, and ne
 
 ## Screenshots
 
-*(Replace the placeholders below with your actual image filenames once uploaded to your repository)*
+*(All images are in the folder images)*
 
-- `![Network Topology](network_topology.jpg)`
-- `![pfSense Interfaces](pfsense_interfaces.jpg)`
-- `![Firewall Rules](firewall_rules.jpg)`
-- `![NAT Configuration](nat_configuration.jpg)`
-- `![Active Directory Structure](active_directory_structure.jpg)`
-- `![GPO Configuration](gpo_configuration.jpg)`
-- `![Shared Folders](shared_folders.jpg)`
-- `![DNS Records](dns_records.jpg)`
-- `![VPN Configuration](vpn_configuration.jpg)`
+- `![Network Topology](images/network_topology.jpg)`
+- `![pfSense Interfaces](images/pfsense_interfaces.jpg)`
+- `![Firewall Rules](images/firewall_rules.jpg)`
+- `![NAT Configuration](images/nat_rules.jpg)`
+- `![Active Directory Structure](images/active_directory.jpg)`
+- `![Shared Folders](images/shared_folder-part1.jpg)`
+- `![Shared Folders](images/shared_folder-part2.jpg)`
+- `![VPN Configuration](images/vpn.jpg)`
 
 ---
 
